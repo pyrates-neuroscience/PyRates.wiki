@@ -3,8 +3,10 @@
 
 Bugfixes:
 - ensure edges can be null
+
 Features:
 - default yaml template path in AbstractBaseTemplate (maybe through environment variable)
+
 Refactoring:
 - review documentation jupyter notebooks
 - review docstrings (for upload to readthedocs)
