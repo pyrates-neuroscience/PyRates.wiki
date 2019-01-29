@@ -1,7 +1,15 @@
 
 ## Roadmap to 0.6
 
-- ??
+Bugfixes:
+- ensure edges can be null
+Features:
+- default yaml template path in AbstractBaseTemplate (maybe through environment variable)
+Refactoring:
+- review documentation jupyter notebooks
+- review docstrings (for upload to readthedocs)
+- revisit non-passing/skipped tests
+- clean up unused code
 
 ## 0.5
 
