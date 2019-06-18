@@ -1,5 +1,10 @@
 
-## Roadmap to 0.6
+## 0.6
+
+### Roadmap to 0.6.1
+
+- generate and review documentation
+- improve performance of frontend classes
 
 Bugfixes:
 - ensure edges can be null
@@ -13,12 +18,12 @@ Refactoring:
 - revisit non-passing/skipped tests
 - clean up unused code
 
+### 0.6.0 
+
+- Introduced cluster compute functionality with grid_search. 
+- more... need to update history
+
 ## 0.5
-
-### Roadmap to 0.5.1
-
-- generate and review documentation
-- improve performance of frontend classes
 
 ### 0.5.0
 
