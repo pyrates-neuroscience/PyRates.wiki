@@ -1,7 +1,16 @@
+## 0.7
+
+### 0.7.1
+
+- ...
+
+### 0.7.0
+
+- ...
 
 ## 0.6
 
-### Roadmap to 0.6.1
+### Roadmap to 0.6.1 (out of date)
 
 - generate and review documentation
 - improve performance of frontend classes
