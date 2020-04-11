@@ -1,3 +1,5 @@
+**Note** replaced by to CHANGELOG.md
+
 ## 0.7
 
 ### 0.7.1
